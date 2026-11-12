@@ -1,7 +1,6 @@
 {
-  "active": true,
-  "inActiveReason": "",
-  "inActiveHelpLink": "https://t.me/hqhma",
-  "inActiveHelpText": "Join Telegram"
+  "active": false,
+  "inActiveReason": "This version is no longer available. Please update the app to the latest version to continue.",
+  "inActiveHelpLink": "https://hqhma-r34.com",
+  "inActiveHelpText": "Update"
 }
-
